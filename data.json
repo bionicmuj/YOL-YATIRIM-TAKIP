@@ -1,8 +1,8 @@
 {
  "yil": 2026,
  "baslik": "KDVLİ 2026 Yol Yatırım Programı",
- "guncelleme": "16.11.2026 09:31",
- "yayin": "16.11.2026 10:37",
+ "guncelleme": "10.12.2026 16:09",
+ "yayin": "10.12.2026 16:10",
  "kalemler": [
   "Yeni Yol",
   "Sanat Yapısı",
@@ -30,26 +30,26 @@
  "bolge": {
   "Yeni Yol": {
    "program_km": 30.0,
-   "gerceklesen_km": 28.594
+   "gerceklesen_km": 31.094
   },
   "Sanat Yapısı": {
    "program_km": 70.0,
-   "gerceklesen_km": 52.25
+   "gerceklesen_km": 54.5
   },
   "Büyük Onarım": {
    "program_km": 53.0,
-   "gerceklesen_km": 38.545
+   "gerceklesen_km": 44.245
   },
   "Üst Yapı": {
    "program_km": 30.0,
-   "gerceklesen_km": 22.45
+   "gerceklesen_km": 27.1
   }
  },
  "il": {
   "SAKARYA": {
    "Yeni Yol": {
     "program_km": 26.5,
-    "gerceklesen_km": 25.094
+    "gerceklesen_km": 27.594
    },
    "Sanat Yapısı": {
     "program_km": 49.25,
@@ -61,7 +61,7 @@
    },
    "Üst Yapı": {
     "program_km": 21.75,
-    "gerceklesen_km": 14.2
+    "gerceklesen_km": 18.85
    }
   },
   "KOCAELİ": {
@@ -71,11 +71,11 @@
    },
    "Sanat Yapısı": {
     "program_km": 20.75,
-    "gerceklesen_km": 5.0
+    "gerceklesen_km": 7.25
    },
    "Büyük Onarım": {
     "program_km": 30.15,
-    "gerceklesen_km": 24.295
+    "gerceklesen_km": 29.995
    },
    "Üst Yapı": {
     "program_km": 8.25,
@@ -131,7 +131,7 @@
    },
    "Büyük Onarım": {
     "program_km": 22.0,
-    "gerceklesen_km": 16.3
+    "gerceklesen_km": 22.0
    },
    "Üst Yapı": {
     "program_km": 0.0,
@@ -177,7 +177,7 @@
   "HENDEK": {
    "Yeni Yol": {
     "program_km": 5.0,
-    "gerceklesen_km": 2.5
+    "gerceklesen_km": 5.0
    },
    "Sanat Yapısı": {
     "program_km": 23.9,
@@ -199,7 +199,7 @@
    },
    "Sanat Yapısı": {
     "program_km": 8.5,
-    "gerceklesen_km": 0.0
+    "gerceklesen_km": 2.25
    },
    "Büyük Onarım": {
     "program_km": 2.9,
@@ -225,7 +225,7 @@
    },
    "Üst Yapı": {
     "program_km": 13.3,
-    "gerceklesen_km": 5.0
+    "gerceklesen_km": 9.65
    }
   }
  },
@@ -309,7 +309,7 @@
     "yol_kod": "208",
     "yol_adi": null,
     "program_km": 5.0,
-    "gerceklesen_km": 2.5
+    "gerceklesen_km": 5.0
    },
    {
     "isletme": "KARASU",
@@ -463,7 +463,7 @@
     "yol_kod": "532",
     "yol_adi": null,
     "program_km": 2.25,
-    "gerceklesen_km": 0.0
+    "gerceklesen_km": 2.25
    },
    {
     "isletme": "İZMİT",
@@ -803,7 +803,7 @@
     "yol_kod": "19",
     "yol_adi": null,
     "program_km": 3.65,
-    "gerceklesen_km": 3.0
+    "gerceklesen_km": 0.0
    },
    {
     "isletme": "KARASU",
@@ -811,7 +811,7 @@
     "yol_kod": "119",
     "yol_adi": "Gebemeşe Mvk-Madendere T",
     "program_km": 9.65,
-    "gerceklesen_km": 2.0
+    "gerceklesen_km": 9.65
    },
    {
     "isletme": "KARASU",
@@ -831,22 +831,16 @@
    "aciklama": "Yapım süreci devam etmektedir."
   },
   {
-   "isletme": "HENDEK",
-   "kalem": "Yeni Yol",
-   "eksik_km": 2.5,
-   "aciklama": "Yapım süreci devam etmektedir."
-  },
-  {
    "isletme": "İZMİT",
    "kalem": "Sanat Yapısı",
-   "eksik_km": 8.5,
+   "eksik_km": 6.25,
    "aciklama": "Not: Sanat Yapısı  kalemindeki 8,5 km'lik eksiklik ilk çıkılan ihalenin yüklenicinin sağlık problemleri sebebiyle iptal edildi  — Tekrar  ihaleye çıkıldı, sözleşme imzalandı."
   },
   {
    "isletme": "KARASU",
    "kalem": "Üst Yapı",
-   "eksik_km": 8.3,
-   "aciklama": "Yapım süreci devam etmektedir."
+   "eksik_km": 3.65,
+   "aciklama": "119 kodlu yol yapıldı.019 kodlu yol yaşanan aşırı yağışlar ve afetler nedeniyle iptal edildi."
   }
  ],
  "ek_notlar": [
