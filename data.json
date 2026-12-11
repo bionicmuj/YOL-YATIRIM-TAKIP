@@ -1,8 +1,8 @@
 {
  "yil": 2026,
  "baslik": "KDVLİ 2026 Yol Yatırım Programı",
- "guncelleme": "10.12.2026 16:09",
- "yayin": "10.12.2026 16:10",
+ "guncelleme": "11.12.2026 11:07",
+ "yayin": "11.12.2026 11:08",
  "kalemler": [
   "Yeni Yol",
   "Sanat Yapısı",
@@ -30,7 +30,7 @@
  "bolge": {
   "Yeni Yol": {
    "program_km": 30.0,
-   "gerceklesen_km": 31.094
+   "gerceklesen_km": 31.554
   },
   "Sanat Yapısı": {
    "program_km": 70.0,
@@ -49,7 +49,7 @@
   "SAKARYA": {
    "Yeni Yol": {
     "program_km": 26.5,
-    "gerceklesen_km": 27.594
+    "gerceklesen_km": 28.054
    },
    "Sanat Yapısı": {
     "program_km": 49.25,
@@ -141,7 +141,7 @@
   "GEYVE": {
    "Yeni Yol": {
     "program_km": 18.0,
-    "gerceklesen_km": 18.344
+    "gerceklesen_km": 18.054
    },
    "Sanat Yapısı": {
     "program_km": 9.75,
@@ -213,7 +213,7 @@
   "KARASU": {
    "Yeni Yol": {
     "program_km": 3.5,
-    "gerceklesen_km": 4.25
+    "gerceklesen_km": 5.0
    },
    "Sanat Yapısı": {
     "program_km": 11.25,
@@ -285,7 +285,7 @@
     "yol_kod": "422",
     "yol_adi": null,
     "program_km": 3.81,
-    "gerceklesen_km": 3.81
+    "gerceklesen_km": 3.52
    },
    {
     "isletme": "GEYVE",
@@ -317,7 +317,7 @@
     "yol_kod": "211",
     "yol_adi": null,
     "program_km": 3.5,
-    "gerceklesen_km": 4.25
+    "gerceklesen_km": 5.0
    },
    {
     "isletme": "KARASU",
