@@ -1,8 +1,8 @@
 {
  "yil": 2026,
  "baslik": "KDVLİ 2026 Yol Yatırım Programı",
- "guncelleme": "29.12.2026 10:49",
- "yayin": "29.12.2026 10:49",
+ "guncelleme": "30.12.2026 10:25",
+ "yayin": "30.12.2026 10:25",
  "kalemler": [
   "Yeni Yol",
   "Sanat Yapısı",
@@ -34,7 +34,7 @@
   },
   "Sanat Yapısı": {
    "program_km": 70.0,
-   "gerceklesen_km": 68.0
+   "gerceklesen_km": 70.0
   },
   "Büyük Onarım": {
    "program_km": 52.0,
@@ -53,7 +53,7 @@
    },
    "Sanat Yapısı": {
     "program_km": 49.25,
-    "gerceklesen_km": 47.25
+    "gerceklesen_km": 49.25
    },
    "Büyük Onarım": {
     "program_km": 21.85,
@@ -181,7 +181,7 @@
    },
    "Sanat Yapısı": {
     "program_km": 23.9,
-    "gerceklesen_km": 21.9
+    "gerceklesen_km": 23.9
    },
    "Büyük Onarım": {
     "program_km": 7.25,
@@ -399,7 +399,7 @@
     "yol_kod": "212",
     "yol_adi": null,
     "program_km": 5.5,
-    "gerceklesen_km": 5.5
+    "gerceklesen_km": 7.2
    },
    {
     "isletme": "HENDEK",
@@ -407,7 +407,7 @@
     "yol_kod": "213",
     "yol_adi": "Kocadüz T.Mvk.-Yarsın T.",
     "program_km": 2.9,
-    "gerceklesen_km": 2.9
+    "gerceklesen_km": 3.2
    },
    {
     "isletme": "HENDEK",
